@@ -1,0 +1,19 @@
+{
+  "passed": 13,
+  "cases": [
+    "Install adds exactly one script and preserves original backup",
+    "Repeated installation is idempotent",
+    "Changed entry point is not overwritten on restore",
+    "Restore returns byte-identical entry and removes only patch runtime",
+    "Restore is idempotent and reinstall works",
+    "Version mismatch is rejected before mutation",
+    "Modified JavaScript build is rejected before mutation",
+    "Common UI and placeholders translate, input values remain unchanged",
+    "Menu access-key DOM and event handlers survive",
+    "Repository content, identities, branch names and editable text are excluded",
+    "Observer handles new nodes, React-style text changes and attribute updates",
+    "Menu label change refreshes the Chinese visual label",
+    "Window teardown completes without observer errors"
+  ],
+  "limitations": "DOM simulation and isolated installer tests; no real Electron UI or Git workflow validation."
+}

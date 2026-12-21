@@ -1,0 +1,13 @@
+{
+  "version": "4.0.1",
+  "platform": "win32",
+  "patchVersion": "0.1.0",
+  "dictionaryEntries": 301,
+  "files": {
+    "package.json": "dd761a881fbb0419882e06d173768db825805f3ff201acdcb370dae3240ae289",
+    "index.html": "b1703d6be63a6ce96468e699518ca62c2dcea6a190be98bfbfddc5ca6e4f286b",
+    "main.js": "ed7b5643a4c802c666e4cadbed4751ef7d57b846b6da2df70d35cbd52c4aa15d",
+    "renderer.js": "df3eb963fd15715825a73f28309f16f559885dba9c1400c80b7baffaa4884bff"
+  },
+  "runtimeHash": "e77ccbf9558f46870d8d48e42f3552aa5e13f9e6fe11b336eca6c01f3b6e47ef"
+}
